@@ -1,0 +1,9 @@
+projetotelebot\Main.class
+projetotelebot\TelegramBot.class
+projetotelebot\UsuarioDAO.class
+projetotelebot\TransacaoMySQLDAO.class
+projetotelebot\Usuario.class
+projetotelebot\Transacao.class
+projetotelebot\ConnectionFactory.class
+projetotelebot\UsuarioMySQLDAO.class
+projetotelebot\TransacaoDAO.class
